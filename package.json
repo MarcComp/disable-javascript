@@ -1,0 +1,11 @@
+{
+  "name": "js-toggle-extension-tests",
+  "version": "1.0.0",
+  "description": "Tests for JS Toggle Chrome extension",
+  "scripts": {
+    "test": "npx playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.42.0"
+  }
+}
